@@ -1,0 +1,43 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f9f9f9;
+  /* Фон в клетку */
+  background-image: 
+    linear-gradient(#e5e5e5 1px, transparent 1px),
+    linear-gradient(90deg, #e5e5e5 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.notepad {
+  max-width: 100%;
+  padding: 15px;
+  margin: 0 auto;
+  background-color: rgba(255, 255, 255, 0.9);
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+/* Улучшаем кнопки для тапов */
+button {
+  padding: 12px 20px;
+  font-size: 16px;
+}
+
+/* Адаптация input */
+#taskInput {
+  width: calc(100% - 24px);
+  padding: 12px;
+  box-sizing: border-box;
+}
+
+@media (min-width: 768px) {
+  .notepad {
+    max-width: 600px;
+    min-height: auto;
+    border-radius: 10px;
+    margin: 20px auto;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+}

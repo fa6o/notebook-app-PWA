@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+
+<!-- PWA-метатеги -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#4CAF50">
+<link rel="manifest" href="/manifest.json">
+<!-- Иконка для iOS -->
+<link rel="apple-touch-icon" href="/icon-192.png">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Блокнот дел</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="notepad">
+        <h1>Мой список дел</h1>
+        <div class="controls">
+            <input type="text" id="taskInput" placeholder="Добавить задачу...">
+            <button id="addBtn">+</button>
+            <button id="clearBtn">Очистить</button>
+        </div>
+        <ul id="taskList"></ul>
+    </div>
+    <script src="script.js"></script>
+    
+    <script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('/sw.js')
+        .then(registration => {
+          console.log('ServiceWorker зарегистрирован');
+        })
+        .catch(err => {
+          console.log('Ошибка:', err);
+        });
+    });
+  }
+</script>
+    
+</body>
+</html>
